@@ -2,8 +2,8 @@ const P={
  bdb1:{n:"Bain de bouche Violet · 1 boîte",p:19.90,e:"square"},
  bdb2:{n:"Bain de bouche Violet · 2 boîtes",p:32.90,e:"square"},
  bdb3:{n:"Bain de bouche Violet · 3 boîtes",p:44.90,e:"square"},
- bandes:{n:"Bandes éclat sans peroxyde (14)",p:16.90,e:"tear"},
- pastilles:{n:"Pastilles dentifrice menthe (60)",p:12.90,e:"flat"},
+ bandes:{n:"Bandes éclat sans peroxyde (14)",p:16.90,e:"strips"},
+ pastilles:{n:"Pastilles dentifrice menthe (60)",p:12.90,e:"tabs"},
  kit:{n:"Kit Sourire Complet",p:39.90,e:"flat"},
  duo:{n:"Duo Fraîcheur",p:27.90,e:"travel"}
 };
