@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LUMIDENS – Bain de bouche éclat</title><style>
+:root{--g:#1747c9;--g2:#1f8fd6;--o:#1747c9;--cream:#f1f6ff;--ink:#1d2a24;--mute:#5d6b64;--line:#e9e2d8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.5;padding-bottom:80px}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.bar{background:var(--g);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:8px}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;max-width:1040px;margin:0 auto}
+.logo{font-weight:900;letter-spacing:3px;font-size:22px;color:var(--g)}
+.logo span{color:var(--o)}
+.cart{font-size:22px;text-decoration:none}
+.hero{display:grid;gap:24px;padding:10px 0 30px}
+@media(min-width:820px){.hero{grid-template-columns:1.05fr 1fr;align-items:center}}
+.shot{background:radial-gradient(circle at 50% 40%,#e9f3ff,#cfe3ff 55%,#a9cbff);border-radius:28px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.shot svg{width:78%;height:auto;filter:drop-shadow(0 18px 24px rgba(0,0,0,.18))}
+.badge{position:absolute;top:16px;left:16px;background:#fff;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;color:var(--g)}
+.stars{color:#f5a623;font-size:15px}
+h1{font-size:30px;line-height:1.15;margin:6px 0 10px}
+.sub{color:var(--mute);margin-bottom:14px}
+.ticks li{list-style:none;margin:6px 0;padding-left:28px;position:relative}
+.ticks li:before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--g);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;font-weight:800}
+.packs{display:grid;gap:10px;margin:18px 0}
+.pack{border:2px solid var(--line);border-radius:16px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;position:relative;background:#fff}
+.pack.on{border-color:var(--g);background:#f1faf5}
+.pack b{font-size:16px}
+.pack small{display:block;color:var(--mute)}
+.price{text-align:right;font-weight:800;font-size:18px}
+.price s{display:block;color:#aaa;font-weight:500;font-size:13px}
+.tag{position:absolute;top:-10px;right:12px;background:var(--o);color:#fff;font-size:11px;font-weight:800;border-radius:999px;padding:3px 9px}
+.btn{display:block;width:100%;border:0;border-radius:14px;background:var(--o);color:#fff;font-size:18px;font-weight:800;padding:16px;cursor:pointer;box-shadow:0 6px 0 #0f2f8a}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #0f2f8a}
+.reass{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:12px}
+section{padding:46px 0}
+.alt{background:var(--cream)}
+h2{font-size:26px;text-align:center;margin-bottom:8px}
+.lead{text-align:center;color:var(--mute);max-width:620px;margin:0 auto 26px}
+.grid3{display:grid;gap:14px}
+@media(min-width:720px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border-radius:20px;padding:20px;border:1px solid var(--line)}
+.ico{font-size:34px}
+.card h3{margin:8px 0 6px;font-size:18px}
+.card p{color:var(--mute);font-size:15px}
+.claim{font-size:12px;color:var(--mute);margin-top:8px;font-style:italic}
+.steps{display:grid;gap:14px}
+@media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{text-align:center}
+.num{width:46px;height:46px;border-radius:50%;background:var(--g);color:#fff;font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+th,td{padding:12px;text-align:center;border-bottom:1px solid var(--line);font-size:15px}
+th:first-child,td:first-child{text-align:left}
+th.us{background:var(--g);color:#fff}
+.y{color:var(--g2);font-weight:800}.n{color:#c44;font-weight:800}
+.nutri td,.nutri th{font-size:14px}
+.rev{display:grid;gap:14px}
+@media(min-width:720px){.rev{grid-template-columns:repeat(3,1fr)}}
+.ex{background:#fff3cd;color:#7a5a00;border-radius:10px;padding:8px 12px;font-size:13px;text-align:center;margin:0 auto 18px;max-width:560px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--mute);margin-top:8px}
+.guar{display:flex;gap:18px;align-items:center;max-width:720px;margin:0 auto}
+.seal{flex:0 0 92px;height:92px;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;text-align:center;font-size:13px;border:5px dashed #fff;outline:4px solid var(--g)}
+.seal b{font-size:26px;line-height:1}
+.legal{font-size:13px;color:var(--mute)}
+.legal h3{color:var(--ink);font-size:15px;margin:14px 0 4px}
+footer{background:var(--ink);color:#cfd8d3;padding:30px 0;font-size:13px;text-align:center}
+footer a{color:#fff;margin:0 6px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px;display:flex;gap:12px;align-items:center;z-index:9;box-shadow:0 -6px 20px rgba(0,0,0,.06)}
+.sticky .p{font-weight:900;font-size:18px;white-space:nowrap}
+.sticky .btn{padding:13px;font-size:16px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:20;padding:20px}
+.modal.on{display:flex}
+.box{background:#fff;border-radius:20px;padding:24px;max-width:380px;text-align:center}
+.box h3{margin-bottom:8px}
+.box p{color:var(--mute);margin-bottom:14px}
+</style></head><body>
+<div class="bar">🚚 Livraison offerte dès 2 flacons · Expédié depuis la France</div>
+<header><div class="logo">LUMI<span>DENS</span></div><a class="cart" href="#acheter">🛒</a></header>
+<div class="wrap"><div class="hero" id="acheter">
+<div class="shot"><span class="badge">💧 Sans peroxyde</span>
+<svg viewBox="0 0 300 330" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#7fd0ff"/><stop offset=".5" stop-color="#c8ecff"/><stop offset="1" stop-color="#7fd0ff"/></linearGradient></defs>
+<rect x="112" y="14" width="76" height="40" rx="8" fill="#1747c9"/><path d="M118 54h64l18 40v200a24 24 0 0 1-24 24h-52a24 24 0 0 1-24-24V94z" fill="url(#b)" stroke="#1747c9" stroke-width="3"/>
+<rect x="104" y="140" width="92" height="120" rx="10" fill="#fff"/><text x="150" y="170" text-anchor="middle" font-family="Arial" font-weight="900" font-size="16" fill="#1747c9" letter-spacing="1">LUMIDENS</text>
+<text x="150" y="190" text-anchor="middle" font-family="Arial" font-weight="700" font-size="10" fill="#1f8fd6">BAIN DE BOUCHE</text><text x="150" y="205" text-anchor="middle" font-family="Arial" font-size="9" fill="#555">Éclat · Menthe fraîche</text><text x="150" y="245" text-anchor="middle" font-family="Arial" font-size="8" fill="#777">500 ml</text></svg></div>
+<div><div class="stars">Nouveau</div>
+<h1>Un sourire plus éclatant, une haleine fraîche</h1>
+<p class="sub">Bain de bouche éclat, menthe fraîche, sans peroxyde. 2 fois par jour après le brossage.</p>
+<ul class="ticks"><li>Aide à éliminer les taches de surface (café, thé)</li><li>Haleine fraîche longtemps</li><li>Sans peroxyde, sans alcool</li><li>Formulé et contrôlé selon la réglementation cosmétique de l'UE</li></ul>
+<div class="packs"><div class="pack" data-p="14.90" data-n="1 flacon"><div><b>1 flacon</b><small>1 mois</small></div><div class="price">14,90 €</div></div>
+<div class="pack on" data-p="24.90" data-n="2 flacons"><span class="tag">LE PLUS CHOISI</span><div><b>2 flacons</b><small>2 mois · livraison offerte</small></div><div class="price"><s>29,80 €</s>24,90 €</div></div>
+<div class="pack" data-p="32.90" data-n="3 flacons"><span class="tag">-26%</span><div><b>3 flacons</b><small>3 mois · livraison offerte</small></div><div class="price"><s>44,70 €</s>32,90 €</div></div></div>
+<button class="btn" onclick="buy()">Ajouter au panier</button>
+<div class="reass"><span>🔒 Paiement sécurisé</span><span>↩️ 14 jours pour changer d'avis</span><span>🇫🇷 Service client en France</span></div></div></div></div>
+<section class="alt"><div class="wrap"><h2>Pourquoi LUMIDENS</h2><p class="lead">Le café, le thé et les sodas laissent des traces. Un geste en plus après le brossage, sans produit agressif.</p>
+<div class="grid3"><div class="card"><div class="ico">✨</div><h3>Éclat</h3><p>Aide à éliminer les taches de surface pour un sourire plus lumineux.</p></div>
+<div class="card"><div class="ico">🌿</div><h3>Fraîcheur</h3><p>Menthe fraîche pour une haleine nette toute la journée.</p></div>
+<div class="card"><div class="ico">💧</div><h3>Doux</h3><p>Sans peroxyde et sans alcool : pas de picotements.</p></div></div></div></section>
+<section><div class="wrap"><h2>Comment l'utiliser</h2><div class="steps">
+<div class="step"><div class="num">1</div><h3>Brosse</h3><p class="sub">Brosse-toi les dents comme d'habitude.</p></div>
+<div class="step"><div class="num">2</div><h3>Rince 30 s</h3><p class="sub">10 ml pur, 30 secondes, puis recrache.</p></div>
+<div class="step"><div class="num">3</div><h3>Matin et soir</h3><p class="sub">La régularité fait la différence.</p></div></div></div></section>
+<section class="alt"><div class="wrap"><h2>LUMIDENS vs bain de bouche classique</h2><table>
+<tr><th></th><th class="us">LUMIDENS</th><th>Classique</th></tr>
+<tr><td>Aide contre les taches de surface</td><td class="y">✓</td><td class="n">✗</td></tr>
+<tr><td>Sans alcool</td><td class="y">✓</td><td>Variable</td></tr>
+<tr><td>Sans peroxyde</td><td class="y">✓</td><td>Variable</td></tr>
+<tr><td>Haleine fraîche</td><td class="y">✓</td><td class="y">✓</td></tr></table></div></section>
+<section><div class="wrap"><h2>Avis clients</h2><div class="ex">⚠️ Exemples de mise en page. À remplacer par de vrais avis vérifiés avant la mise en vente.</div><div class="rev">
+<div class="card"><p>« Exemple d'avis : goût, fraîcheur, habitude prise. »</p><p class="claim">Prénom, ville</p></div>
+<div class="card"><p>« Exemple d'avis : livraison et emballage. »</p><p class="claim">Prénom, ville</p></div>
+<div class="card"><p>« Exemple d'avis : un point positif et une remarque. »</p><p class="claim">Prénom, ville</p></div></div></div></section>
+<section class="alt"><div class="wrap"><div class="guar"><div class="seal"><b>14</b>JOURS</div><div><h2 style="text-align:left">Tu changes d'avis ? Pas de souci.</h2><p class="sub">14 jours après réception pour renvoyer ton flacon non ouvert et être remboursé.</p></div></div></div></section>
+<section><div class="wrap"><h2>Questions fréquentes</h2>
+<details><summary>Ça blanchit les dents ?</summary><p>Non, ce n'est pas un blanchiment. Il aide à éliminer les taches de surface pour retrouver l'éclat naturel de tes dents. Pour un blanchiment, demande à ton dentiste.</p></details>
+<details><summary>Ça remplace le brossage ?</summary><p>Non, c'est un complément du brossage et du fil dentaire.</p></details>
+<details><summary>À partir de quel âge ?</summary><p>Pour les adultes et les enfants de plus de 12 ans. Ne pas avaler.</p></details>
+<details><summary>Délais de livraison ?</summary><p>Expédition sous 24-48 h, livraison en 2 à 4 jours ouvrés en France.</p></details>
+<details><summary>Je peux me faire rembourser ?</summary><p>Oui, 14 jours après réception (droit de rétractation).</p></details></div></section>
+<section class="alt"><div class="wrap legal"><h2>Informations importantes</h2>
+<h3>Produit</h3><p>Bain de bouche cosmétique, 500 ml. Ne pas avaler. Tenir hors de portée des enfants. En cas de contact avec les yeux, rincer abondamment.</p>
+<h3>Ingrédients (INCI)</h3><p>[À compléter avec la liste INCI exacte du fabricant.]</p>
+<h3>Personne responsable (Règlement CE 1223/2009)</h3><p>[Nom et adresse de la personne responsable dans l'UE, n° de lot, PAO.]</p>
+<h3>Mentions légales / CGV</h3><p>[À compléter : entreprise, SIRET, adresse, contact, hébergeur, CGV, confidentialité.]</p></div></section>
+<footer><div class="logo" style="color:#fff;margin-bottom:8px">LUMI<span>DENS</span></div><p><a href="#">Mentions légales</a>·<a href="#">CGV</a>·<a href="#">Contact</a></p><p style="margin-top:8px">© 2026 LUMIDENS · Site de démonstration</p></footer>
+<div class="sticky"><div class="p" id="sp">24,90 €</div><button class="btn" onclick="buy()">Ajouter au panier</button></div>
+<div class="modal" id="m"><div class="box"><h3>🛒 Ajouté !</h3><p id="mt"></p><p>Le paiement n'est pas encore activé : c'est un site de démonstration.</p><button class="btn" onclick="document.getElementById('m').classList.remove('on')">OK</button></div></div>
+<script>let cur={p:"24,90 €",n:"2 flacons"};document.querySelectorAll('.pack').forEach(el=>el.onclick=()=>{document.querySelectorAll('.pack').forEach(x=>x.classList.remove('on'));el.classList.add('on');cur={p:(+el.dataset.p).toFixed(2).replace('.',',')+' €',n:el.dataset.n};document.getElementById('sp').textContent=cur.p});function buy(){document.getElementById('mt').textContent=cur.n+' · '+cur.p;document.getElementById('m').classList.add('on')}</script>
+</body></html>
