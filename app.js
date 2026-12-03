@@ -27,7 +27,7 @@ function toast(t){const e=document.getElementById('toast');e.textContent=t;e.cla
 function checkout(){if(!get().length){toast('Ton panier est vide');return}closeCart();document.getElementById('co').classList.add('on')}
 function menu(o){document.getElementById('menu').classList.toggle('on',o)}
 document.addEventListener('DOMContentLoaded',()=>{render();
- const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('in');else io.observe(e)});
  const cd=document.querySelectorAll('.cdn');if(cd.length){const tick=()=>{const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);let s=Math.floor((m-n)/1000);const h=String(Math.floor(s/3600)).padStart(2,'0'),mi=String(Math.floor(s%3600/60)).padStart(2,'0'),se=String(s%60).padStart(2,'0');cd.forEach(e=>e.innerHTML=`<b>${h}</b>:<b>${mi}</b>:<b>${se}</b>`)};tick();setInterval(tick,1000)}
  const st=document.getElementById('sticky'),anchor=document.getElementById('addMain');if(st&&anchor){new IntersectionObserver(([e])=>st.classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0)).observe(anchor)}
  document.querySelectorAll('form.nl').forEach(f=>f.onsubmit=e=>{e.preventDefault();f.innerHTML='<p style="font-weight:800">Merci ! Tu es inscrit(e) 💜</p>'});
