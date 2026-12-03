@@ -29,8 +29,8 @@ header{position:sticky;top:0;z-index:30;background:var(--glass);backdrop-filter:
 .btn.full{width:100%}
 .btn.ghost{background:#fff;color:var(--p);box-shadow:none;border:2px solid var(--p)}
 .hero{position:relative;overflow:hidden;background:radial-gradient(1000px 500px at 80% 0%,#e9d5ff,transparent 60%),radial-gradient(800px 400px at 0% 100%,#fbcfe8,transparent 60%),var(--bg)}
-.hgrid{display:grid;gap:26px;padding:34px 0 46px;align-items:center}
-@media(min-width:900px){.hgrid{grid-template-columns:1.05fr 1fr;padding:60px 0 80px}}
+.hgrid{display:grid;gap:26px;padding-top:34px;padding-bottom:46px;align-items:center}
+@media(min-width:900px){.hgrid{grid-template-columns:1.05fr 1fr;padding-top:60px;padding-bottom:80px}}
 .pill{display:inline-flex;gap:6px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;color:var(--p)}
 h1{font-size:clamp(32px,6vw,56px);line-height:1.05;letter-spacing:-1px;margin:14px 0}
 h1 em,h2 em{font-style:normal;background:linear-gradient(90deg,var(--p),var(--p3));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -92,7 +92,7 @@ footer a:hover{color:#fff}
 .pay{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
 .pay span{background:#2c2142;border-radius:6px;padding:4px 8px;font-size:11px;font-weight:700}
 /* product page */
-.pgrid{display:grid;gap:26px;padding:26px 0}
+.pgrid{display:grid;gap:26px;padding-top:26px;padding-bottom:26px}
 @media(min-width:900px){.pgrid{grid-template-columns:1.1fr 1fr}}
 .gallery .main{background:linear-gradient(160deg,#f3e8ff,#fdf2f8);border-radius:28px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;padding:26px}
 .thumbs{display:flex;gap:8px;margin-top:10px}
